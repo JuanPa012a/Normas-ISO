@@ -1,0 +1,17 @@
+/normas/
+/target/
+/build/
+Thumbs.db
+ehthumbs.db
+Icon?
+.DS_Store
+desktop.ini
+
+/.idea/
+/*.iml
+*.log
+*.tmp
+*.swp
+*.bak
+*.DS_Store
+/.vscode/

@@ -1,0 +1,239 @@
+/* Fondo general del frame */
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #f8fafc, #e0e7ef);
+}
+
+/* Menú lateral (Accordion) */
+.accordion, .menu-lateral {
+    -fx-background-color: linear-gradient(to bottom, #f5f7fa, #c3cfe2);
+    -fx-padding: 20 0 20 0;
+    -fx-border-width: 0 1 0 0;
+    -fx-border-color: #b0b8c1;
+    -fx-effect: dropshadow(gaussian, #b0b8c1, 8, 0.2, 2, 0);
+    -fx-background-radius: 0 20 20 0;
+}
+
+/* Botones del menú lateral */
+.menu-lateral .button, .accordion .button {
+    -fx-background-color: transparent;
+    -fx-font-size: 15px;
+    -fx-text-fill: #374151;
+    -fx-padding: 10 18;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 8;
+    -fx-transition: all 0.2s;
+}
+
+.menu-lateral .button:hover, .accordion .button:hover {
+    -fx-background-color: #e0e7ef;
+    -fx-text-fill: #007acc;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #b0b8c1, 4, 0.1, 1, 0);
+}
+
+.menu-lateral .hyperlink, .accordion .hyperlink {
+    -fx-background-color: transparent;
+    -fx-font-size: 15px;
+    -fx-text-fill: #374151;
+    -fx-padding: 10 18;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 8;
+    -fx-transition: all 0.2s;
+}
+.menu-lateral .hyperlink:hover, .accordion .hyperlink:hover {
+    -fx-background-color: #e0e7ef;
+    -fx-text-fill: #007acc;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #b0b8c1, 4, 0.1, 1, 0);
+}
+
+/* Título principal */
+.label#txtTitulo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #007acc;
+    -fx-padding: 20 0 10 0;
+    -fx-effect: dropshadow(gaussian, #b0b8c1, 4, 0.1, 1, 0);
+}
+
+/* Panel central */
+.center-pane, .border-pane .center {
+    -fx-background-color: #fff;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, #b0b8c1, 12, 0.15, 0, 2);
+    -fx-padding: 24;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1;
+}
+
+/* Botón de toggle menú */
+.toggle-button {
+    -fx-background-color: transparent;
+    -fx-font-size: 22px;
+    -fx-text-fill: #007acc;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+}
+
+.toggle-button:hover {
+    -fx-background-color: #e0e7ef;
+    -fx-cursor: hand;
+}
+
+/* Estilo para TitledPane */
+.titled-pane {
+    -fx-background-color: linear-gradient(to bottom, #f5f7fa, #c3cfe2);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #b0b8c1;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, #b0b8c1, 8, 0.15, 0, 2);
+    -fx-padding: 8 0 8 0;
+}
+
+/* Estilo para el título del TitledPane */
+.titled-pane > .title {
+    -fx-background-color: transparent;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #007acc;
+    -fx-padding: 10 18;
+    -fx-background-radius: 12 12 0 0;
+}
+
+/* Estilo para el contenido del TitledPane */
+.titled-pane > *.content {
+    -fx-background-color: #fff;
+    -fx-background-radius: 0 0 12 12;
+    -fx-padding: 16;
+}
+
+.label {
+    -fx-background-color: transparent;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #007acc;      /* Azul para destacar, igual que el focus del TextField */
+    -fx-padding: 0 0 4 2;        /* Espacio inferior para separar del TextField */
+    -fx-effect: dropshadow(gaussian, #b0b8c1, 2, 0.05, 0, 1);
+    -fx-background-radius: 0;
+}
+
+
+
+.text-field {
+    /* Estilos específicos para el TextField interno */
+    -fx-background-color: #ffffff;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 5;
+    -fx-padding: 5 10;
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #95a5a6;
+}
+.text-field:focused {
+    -fx-border-color: #2980b9;
+    -fx-background-color: #ecf0f1;
+}
+
+.combo-box {
+    -fx-background-color: #f0f4f8;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #cbd5e0;
+    -fx-border-width: 1;
+    -fx-padding: 6 12;
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-text-fill: #2d3748;
+    -fx-min-width: 150px ; -fx-pref-width: 280px; -fx-max-width: 400px;
+}
+.button {
+    -fx-background-color: #fffdfd;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #cbd5e0;
+    -fx-border-width: 1;
+    -fx-padding: 6 12;
+    -fx-text-fill: #2d3748;
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+.accordion {
+    -fx-background-color: #ecf0f1;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 2);
+}
+/* Estilo de los TitledPane dentro del Accordion */
+.titled-pane {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-border-color: #dcdde1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+}
+
+.titled-pane > .title {
+    -fx-background-color: #dfe6e9;
+    -fx-padding: 8;
+}
+.titled-pane > .title {
+    -fx-background-color: #dfe6e9;
+    -fx-padding: 8;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #333;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #e6f2ff;
+    -fx-text-fill: #0078d7;
+}
+
+.combo-box:focused {
+    -fx-border-color: #005fa3;
+    -fx-effect: dropshadow(three-pass-box, #b3d8ff, 5, 0, 0, 0);
+}
+.list-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+    -fx-cell-hover-color: #ecf0f1; /* Esto no funciona directamente pero dejo idea */
+}
+
+/* Estilo para las celdas del ListView */
+.list-cell {
+    -fx-padding: 8 10;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Cambiar fondo de la celda cuando está seleccionada */
+.list-cell:filled:selected, .list-cell:filled:selected:hover {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+GridPane{
+    -fx-padding: 15;               /* Padding interno del GridPane */
+    -fx-hgap: 15;                  /* Espacio horizontal entre columnas */
+    -fx-vgap: 25;                  /* Espacio vertical entre filas */
+    -fx-background-color: #f5f5f5; /* Color de fondo del grid */
+    -fx-border-color: #cccccc;     /* Borde externo */
+    -fx-border-radius: 10;         /* Bordes redondeados */
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0.5, 2, 2); /* Sombra suave */
+}
+
+
+
